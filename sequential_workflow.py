@@ -17,7 +17,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 llm=ChatOpenAI(
-    model_name="gpt-4o-mini")
+    model_name="gpt-4o-mini", temperature=0.7)
 
 def editor_node(state: pipelinestate)->dict:
     """ Stage 1: Cleans up grammer, removes typos, and refines the tone."""
