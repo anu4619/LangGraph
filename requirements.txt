@@ -1,6 +1,7 @@
 langgraph
 langchain
 langchain-openai
+langchain-groq
 python-dotenv
 
 langchain-community
@@ -12,3 +13,4 @@ pypdf
 typing-extensions
 pydantic
 streamlit
+langchain-tavily
