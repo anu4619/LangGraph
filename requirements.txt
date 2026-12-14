@@ -14,3 +14,7 @@ typing-extensions
 pydantic
 streamlit
 langchain-tavily
+aiosqlite==0.22.1
+langgraph-checkpoint-sqlite==3.2.0
+sqlite-vec==0.1.9
+ddgs
