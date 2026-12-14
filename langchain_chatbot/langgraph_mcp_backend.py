@@ -38,7 +38,7 @@ def submit_async_task(coro):
 # -------------------
 # 1. LLM
 # -------------------
-llm = ChatOpenAI()
+llm = ChatOpenAI(model="gpt-4o-mini")
 
 # -------------------
 # 2. Tools
